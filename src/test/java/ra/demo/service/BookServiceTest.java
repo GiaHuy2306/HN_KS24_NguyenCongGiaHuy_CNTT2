@@ -11,6 +11,7 @@ import ra.demo.exception.BookNotFound;
 import ra.demo.model.dto.request.BookDTO;
 import ra.demo.model.entity.Book;
 import ra.demo.repository.BookResporitory;
+import ra.demo.service.impl.BookServiceImpl;
 
 import java.util.List;
 import java.util.Optional;
@@ -27,7 +28,7 @@ public class BookServiceTest {
     private BookResporitory bookResporitory;
 
     @InjectMocks
-    private BookService bookService;
+    private BookServiceImpl bookService;
 
     private Book book1;
     private Book book2;
